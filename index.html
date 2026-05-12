@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Serviços Digitais Profissionais</title>
+
+<style>
+:root{
+  --preto:#020617;
+  --azul-escuro:#0f172a;
+  --azul-claro:#38bdf8;
+  --vermelho:#ef4444;
+  --verde:#22c55e;
+  --branco:#e5e7eb;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:linear-gradient(180deg,var(--preto),var(--azul-escuro));
+  color:var(--branco);
+}
+
+header{
+  padding:60px 20px;
+  text-align:center;
+  background:
+    radial-gradient(circle at top, rgba(56,189,248,.25), transparent 60%),
+    linear-gradient(135deg,#020617,#0f172a);
+}
+
+header h1{
+  font-size:2.5rem;
+  color:var(--azul-claro);
+}
+
+header p{
+  max-width:900px;
+  margin:20px auto 0;
+  font-size:1.1rem;
+  opacity:.9;
+}
+
+section{
+  max-width:1200px;
+  margin:auto;
+  padding:50px 20px;
+}
+
+h2{
+  margin-bottom:30px;
+  color:var(--azul-claro);
+}
+
+.services{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:25px;
+}
+
+.card{
+  background:#020617;
+  border-radius:16px;
+  overflow:hidden;
+  box-shadow:0 15px 40px rgba(0,0,0,.6);
+  transition:.4s;
+}
+
+.card:hover{
+  transform:translateY(-8px) scale(1.02);
+  box-shadow:0 0 25px rgba(56,189,248,.4);
+}
+
+.card img{
+  width:100%;
+  height:170px;
+  object-fit:cover;
+}
+
+.card-content{
+  padding:20px;
+}
+
+.card h3{
+  color:#93c5fd;
+  margin-bottom:10px;
+}
+
+.card p{
+  font-size:.95rem;
+  line-height:1.5;
+  margin-bottom:15px;
+}
+
+.price{
+  font-size:1.3rem;
+  font-weight:bold;
+  color:var(--verde);
+  margin-bottom:15px;
+}
+
+.card button{
+  width:100%;
+  padding:14px;
+  border:none;
+  border-radius:10px;
+  background:linear-gradient(135deg,var(--azul-claro),#2563eb);
+  color:#020617;
+  cursor:pointer;
+}
+
+.info{
+  background:#020617;
+  border-radius:16px;
+  padding:30px;
+  line-height:1.7;
+}
+
+footer{
+  text-align:center;
+  padding:25px;
+  background:#020617;
+  opacity:.85;
+  font-size:.9rem;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Serviços Digitais & Soluções Web</h1>
+  <p>
+    Sites, sistemas, automações, aplicativos e soluções digitais sob medida.<br>
+    <strong>Pagamento somente após o trabalho finalizado (Pix).</strong>
+  </p>
+</header>
+
+<section>
+<h2>💼 Serviços Disponíveis</h2>
+
+<div class="services">
+
+<div class="card">
+  <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085">
+  <div class="card-content">
+    <h3>Site Profissional para Empresas</h3>
+    <p>
+      Site moderno e responsivo para empresas, autônomos ou projetos pessoais.
+      Ideal para divulgar serviços, contatos e gerar mais credibilidade.
+    </p>
+    <div class="price">R$ 350,00</div>
+    <button onclick="contato('Site Profissional','R$ 350,00')">Falar no WhatsApp</button>
+  </div>
+</div>
+
+<div class="card">
+  <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71">
+  <div class="card-content">
+    <h3>Sistema de Controle de Produção</h3>
+    <p>
+      Sistema web para registro de produção, dados internos e relatórios.
+      Ideal para organizar equipes, processos e resultados.
+    </p>
+    <div class="price">R$ 500,00</div>
+    <button onclick="contato('Sistema de Produção','R$ 500,00')">Falar no WhatsApp</button>
+  </div>
+</div>
+
+<div class="card">
+  <img src="https://images.unsplash.com/photo-1611746872915-64382b5c76da">
+  <div class="card-content">
+    <h3>Bot de WhatsApp para Loja</h3>
+    <p>
+      Automação de atendimento, envio de catálogo, preços e respostas automáticas.
+      Ideal para quem vende diretamente pelo WhatsApp.
+    </p>
+    <div class="price">R$ 450,00</div>
+    <button onclick="contato('Bot de WhatsApp','R$ 450,00')">Falar no WhatsApp</button>
+  </div>
+</div>
+
+<div class="card">
+  <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836">
+  <div class="card-content">
+    <h3>Site de Vendas / Lanchonete</h3>
+    <p>
+      Cardápio digital, produtos, preços e pedidos diretos via WhatsApp.
+      Ideal para lanchonetes, restaurantes e comércios locais.
+    </p>
+    <div class="price">R$ 300,00</div>
+    <button onclick="contato('Site de Vendas','R$ 300,00')">Falar no WhatsApp</button>
+  </div>
+</div>
+
+<div class="card">
+  <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9">
+  <div class="card-content">
+    <h3>Site Romântico / Carta Digital</h3>
+    <p>
+      Página personalizada com mensagem romântica, pedido de namoro,
+      pedido de desculpas ou declaração especial. Emoção garantida ❤️
+    </p>
+    <div class="price">R$ 150,00</div>
+    <button onclick="contato('Site Romântico','R$ 150,00')">Falar no WhatsApp</button>
+  </div>
+</div>
+
+<div class="card">
+  <img src="https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04">
+  <div class="card-content">
+    <h3>Site de Currículo Online</h3>
+    <p>
+      Criação de currículo em formato de site, acessível por link.
+      O cliente pode acessar quando quiser, compartilhar e imprimir direto
+      pelo celular em PDF.
+    </p>
+    <div class="price">R$ 15,00 (pagamento único)</div>
+    <button onclick="contato('Site de Currículo Online','R$ 15,00')">Falar no WhatsApp</button>
+  </div>
+</div>
+
+<div class="card">
+  <img src="https://images.unsplash.com/photo-1518770660439-4636190af475">
+  <div class="card-content">
+    <h3>Aplicativo de Filmes e Séries (TV Smart)</h3>
+    <p>
+      Aplicativo para assistir filmes e séries grátis na TV Smart.
+      Pagamento único. Envio apenas dos melhores aplicativos, testados,
+      para você e sua família curtirem sem mensalidade.
+    </p>
+    <div class="price">R$ 10,00 (pagamento único)</div>
+    <button onclick="contato('App de Filmes e Séries','R$ 10,00')">Falar no WhatsApp</button>
+  </div>
+</div>
+
+<div class="card">
+  <img src="https://images.unsplash.com/photo-1600267185393-e158a98703de">
+  <div class="card-content">
+    <h3>Investigação Digital (Legal)</h3>
+    <p>
+      Investigação digital utilizando apenas dados públicos e métodos legais.
+      Auxílio para encontrar pessoas, verificar informações e esclarecer situações.
+    </p>
+    <div class="price">Sob consulta</div>
+    <button onclick="contato('Investigação Digital','Sob consulta')">Falar no WhatsApp</button>
+  </div>
+</div>
+
+</div>
+</section>
+
+<footer>
+© 2026 • Serviços Digitais • Atendimento via WhatsApp
+</footer>
+
+<script>
+function contato(servico, preco){
+  const numero = "5592981279375";
+  const texto = `Olá! Tenho interesse no serviço:
+
+📌 Serviço: ${servico}
+💰 Preço: ${preco}
+
+📝 Descrição do que eu quero:
+- Como deve ser?
+- Cores ou estilo?
+- Prazo desejado?`;
+
+  window.open("https://wa.me/"+numero+"?text="+encodeURIComponent(texto),"_blank");
+}
+</script>
+
+</body>
+</html>
